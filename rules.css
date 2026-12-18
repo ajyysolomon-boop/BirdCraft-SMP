@@ -1,0 +1,134 @@
+.rules-container {
+    width: min(1120px, 88%);
+    margin: 0 auto;
+    padding: clamp(48px, 7vw, 82px) 0 34px;
+}
+
+.rules-heading {
+    max-width: 700px;
+    margin: 0 auto 48px;
+    padding: clamp(26px, 5vw, 48px);
+    text-align: center;
+    background: rgba(11, 16, 12, 0.62);
+    border: 1px solid rgba(220, 232, 213, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 18px 56px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.rules-heading .eyebrow {
+    margin-bottom: 10px;
+}
+
+.rules-heading h1 {
+    font-size: clamp(34px, 6vw, 54px);
+    letter-spacing: 3px;
+    line-height: 1.15;
+    margin: 0 0 14px;
+}
+
+.rules-heading > p:last-child {
+    color: #d0d6cb;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.rules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.rule-card {
+    padding: 26px 28px;
+    background: rgba(14, 21, 15, 0.72);
+    border: 1px solid rgba(220, 232, 213, 0.19);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.rule-card:hover {
+    background: rgba(19, 28, 20, 0.82);
+    border-color: rgba(201, 221, 185, 0.55);
+    transform: translateY(-3px);
+}
+
+.rule-card h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #edf2e8;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.rule-card h2 span {
+    font-size: 19px;
+}
+
+.rule-card ul {
+    list-style: none;
+}
+
+.rule-card li {
+    color: #d0d6cb;
+    font-size: 12px;
+    line-height: 1.75;
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(220, 232, 213, 0.12);
+}
+
+.rule-card li:last-child {
+    border-bottom: none;
+}
+
+.rules-ending {
+    margin-top: 24px;
+    padding: 34px 20px;
+    text-align: center;
+    background: rgba(11, 16, 12, 0.58);
+    border: 1px solid rgba(220, 232, 213, 0.16);
+    border-radius: 14px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.rules-ending h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.rules-ending p {
+    color: #d0d6cb;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .rules-container {
+        width: 90%;
+        padding-top: 36px;
+    }
+
+    .rules-heading {
+        margin-bottom: 26px;
+    }
+
+    .rules-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .rule-card {
+        padding: 23px;
+    }
+
+    .rule-card li {
+        font-size: 12px;
+    }
+}
